@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Musatat — Pencatat Keuangan Pribadi</title>
+  <link rel="icon" href="data:image/png;base64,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" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0f1117; --surface: #1a1d27; --border: #2a2d3a;
+      --accent: #6c8fff; --accent-dim: #3a4a80;
+      --text: #e8eaf0; --text-secondary: #8b90a4;
+      --danger: #ff6b6b; --green: #4ade80; --radius: 12px;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Inter", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 16px; }
+
+    /* NAV */
+    nav { position: sticky; top: 0; z-index: 100; background: rgba(15,17,23,0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 24px; }
+    .nav-inner { max-width: 1000px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 12px; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; flex-shrink: 0; }
+    .nav-logo img { width: 28px; height: 28px; border-radius: 7px; object-fit: cover; }
+    .nav-links { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; pointer-events: none; }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-size: 13px; font-weight: 500; transition: color 0.2s; white-space: nowrap; pointer-events: auto; cursor: pointer; }
+    .nav-links a:hover { color: var(--text); }
+    .lang-toggle { display: flex; background: var(--surface); border: 1px solid var(--border); border-radius: 50px; padding: 3px; gap: 2px; flex-shrink: 0; }
+    .lang-btn { padding: 4px 12px; border-radius: 50px; font-size: 12px; font-weight: 700; cursor: pointer; border: none; background: transparent; color: var(--text-secondary); transition: all 0.2s; }
+    .lang-btn.active { background: var(--accent); color: #0f1117; }
+
+    /* HERO */
+    .hero { text-align: center; padding: 72px 24px 56px; background: radial-gradient(ellipse 70% 50% at 50% 0%, #1c2240 0%, transparent 70%); }
+    .app-icon { width: 108px; height: 108px; border-radius: 26px; overflow: hidden; display: inline-block; margin-bottom: 24px; box-shadow: 0 8px 40px rgba(108,143,255,0.2); }
+    .app-icon img { width: 100%; height: 100%; object-fit: cover; }
+    .hero h1 { font-size: 42px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 12px; }
+    .hero h1 span { color: var(--accent); }
+    .hero-sub { font-size: 17px; color: var(--text-secondary); max-width: 500px; margin: 0 auto 32px; }
+    .badge-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 50px; font-size: 13px; font-weight: 600; border: 1px solid var(--border); color: var(--text-secondary); }
+    .badge-dot { width: 7px; height: 7px; border-radius: 50%; }
+    .dot-green { background: var(--green); }
+    .dot-accent { background: var(--accent); }
+
+    /* MAIN */
+    main { max-width: 1000px; margin: 0 auto; padding: 0 24px 80px; }
+
+    /* SECTION */
+    .section { margin-bottom: 60px; padding-top: 8px; }
+    .section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+    .section-icon { width: 36px; height: 36px; border-radius: 8px; background: var(--surface); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+    .section-header h2 { font-size: 22px; font-weight: 700; }
+
+    /* FEATURE GRID */
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+    .feature-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+    .feature-card .fc-icon { font-size: 28px; margin-bottom: 12px; }
+    .feature-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; color: var(--text); }
+    .feature-card p { font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
+    .feature-card .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .tag { padding: 2px 10px; border-radius: 50px; font-size: 12px; font-weight: 500; background: rgba(108,143,255,0.1); border: 1px solid rgba(108,143,255,0.25); color: var(--accent); }
+
+    /* CARD */
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 12px; }
+    .card h3 { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px; }
+    .card p { color: var(--text-secondary); font-size: 15px; margin-bottom: 8px; }
+    .card p:last-child { margin-bottom: 0; }
+
+    ul.card-list { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+    ul.card-list li { display: flex; align-items: flex-start; gap: 10px; color: var(--text-secondary); font-size: 14px; }
+    ul.card-list li::before { content: "→"; color: var(--accent); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+    .pill-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+    .pill { padding: 3px 11px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid; }
+    .pill-no { background: rgba(255,107,107,0.08); border-color: rgba(255,107,107,0.35); color: var(--danger); }
+    .pill-yes { background: rgba(108,143,255,0.08); border-color: rgba(108,143,255,0.3); color: var(--accent); }
+
+    /* TABLE */
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th { text-align: left; padding: 10px 14px; color: var(--text-secondary); font-weight: 600; border-bottom: 1px solid var(--border); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+    td { padding: 10px 14px; color: var(--text-secondary); border-bottom: 1px solid rgba(42,45,58,0.5); vertical-align: top; font-size: 14px; }
+    tr:last-child td { border-bottom: none; }
+    .yes { color: var(--green); font-weight: 700; }
+    .no { color: var(--danger); font-weight: 700; }
+    .na { color: var(--text-secondary); opacity: 0.5; }
+
+    /* CALLOUTS */
+    .callout { background: rgba(255,107,107,0.06); border: 1px solid rgba(255,107,107,0.25); border-radius: var(--radius); padding: 14px 18px; margin-bottom: 12px; font-size: 14px; color: var(--text-secondary); }
+    .callout strong { color: var(--danger); }
+    .callout-blue { background: rgba(108,143,255,0.06); border: 1px solid rgba(108,143,255,0.25); border-radius: var(--radius); padding: 14px 18px; margin-bottom: 12px; font-size: 14px; color: var(--text-secondary); }
+    .callout-blue strong { color: var(--accent); }
+
+    /* CONTACT */
+    .contact-card { background: linear-gradient(135deg,#1a1d27,#1e2235); border: 1px solid var(--accent-dim); border-radius: var(--radius); padding: 28px 32px; text-align: center; }
+    .contact-card h3 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+    .contact-card p { color: var(--text-secondary); margin-bottom: 20px; font-size: 15px; }
+    .contact-card a { display: inline-block; padding: 12px 28px; background: var(--accent); color: #0f1117; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 15px; transition: opacity 0.2s; }
+    .contact-card a:hover { opacity: 0.85; }
+
+    /* FOOTER */
+    footer { border-top: 1px solid var(--border); text-align: center; padding: 28px 24px; color: var(--text-secondary); font-size: 13px; }
+    footer a { color: var(--text-secondary); text-decoration: underline; }
+
+    .effective-date { display: inline-block; background: var(--surface); border: 1px solid var(--border); border-radius: 50px; padding: 4px 14px; font-size: 12px; color: var(--text-secondary); margin-bottom: 32px; }
+
+    /* SPEC ROWS */
+    .spec-row { display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+    .spec-box { flex: 1; min-width: 180px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; }
+    .spec-box .spec-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-secondary); margin-bottom: 4px; }
+    .spec-box .spec-value { font-size: 15px; font-weight: 600; color: var(--text); }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 28px; }
+      .nav-links a { display: none; }
+      .card { padding: 14px 16px; }
+      .contact-card { padding: 20px; }
+      .feature-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="data:image/png;base64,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" alt="Musatat" />
+      <span>Musatat</span>
+    </a>
+    <div class="nav-links">
+      <a href="#fitur" data-id="nav-fitur">Fitur</a>
+      <a href="#privacy" data-id="nav-privacy">Privasi</a>
+      <a href="#data-safety" data-id="nav-datasafety">Keamanan Data</a>
+      <a href="#permissions" data-id="nav-izin">Izin</a>
+      <a href="#terms" data-id="nav-terms">Ketentuan</a>
+      <a href="#contact" data-id="nav-contact">Kontak</a>
+    </div>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('id')">ID</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="app-icon">
+    <img src="data:image/png;base64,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" alt="Musatat Logo" />
+  </div>
+  <h1>Musa<span>tat</span></h1>
+  <p class="hero-sub" data-id="hero-sub">Pencatat keuangan pribadi. Sepenuhnya offline. Data kamu tidak pernah meninggalkan perangkat.</p>
+  <div class="badge-row">
+    <span class="badge"><span class="badge-dot dot-green"></span><span data-id="b1">Tanpa Internet</span></span>
+    <span class="badge"><span class="badge-dot dot-accent"></span><span data-id="b2">Tanpa Akun</span></span>
+    <span class="badge"><span class="badge-dot dot-green"></span><span data-id="b3">Zero Pengumpulan Data</span></span>
+  </div>
+</div>
+
+<main>
+  <div style="text-align:center;margin-bottom:40px;">
+    <span class="effective-date" data-id="effective">Berlaku sejak: 16 Juni 2025</span>
+  </div>
+
+  <!-- ==================== FITUR ==================== -->
+  <section class="section" id="fitur">
+    <div class="section-header">
+      <div class="section-icon">✨</div>
+      <h2 data-id="s-fitur">Fitur Lengkap</h2>
+    </div>
+
+    <div class="feature-grid">
+
+      <div class="feature-card">
+        <div class="fc-icon">📝</div>
+        <h3 data-id="f1t">Catatan Pemasukan &amp; Pengeluaran</h3>
+        <p data-id="f1d">Tambah, edit, dan hapus catatan keuangan dengan judul, nominal, kuantitas, kategori, tanggal, dan catatan opsional. Dukung format mata uang IDR.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f1-1">Pemasukan &amp; Pengeluaran</span>
+          <span class="tag" data-id="f1-2">Kuantitas</span>
+          <span class="tag" data-id="f1-3">Soft Delete</span>
+          <span class="tag" data-id="f1-4">Favorit</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">🔍</div>
+        <h3 data-id="f2t">Filter &amp; Pencarian Canggih</h3>
+        <p data-id="f2d">Filter catatan berdasarkan tipe, multi-kategori, rentang tanggal, rentang nominal, dan teks pencarian. Pagination untuk performa optimal.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f2-1">Multi Kategori</span>
+          <span class="tag" data-id="f2-2">Rentang Tanggal</span>
+          <span class="tag" data-id="f2-3">Rentang Nominal</span>
+          <span class="tag" data-id="f2-4">Full-text Search</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">📂</div>
+        <h3 data-id="f3t">Manajemen Kategori</h3>
+        <p data-id="f3d">Kategori bawaan untuk pemasukan dan pengeluaran. Tambah, edit, dan hapus kategori kustom sesuai kebutuhan.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f3-1">Kategori Kustom</span>
+          <span class="tag" data-id="f3-2">Pemasukan &amp; Pengeluaran</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">📚</div>
+        <h3 data-id="f4t">Multi Buku (Akun)</h3>
+        <p data-id="f4d">Buat beberapa buku keuangan terpisah — misalnya Buku Pribadi, Buku Usaha, atau Buku Keluarga. Setiap buku memiliki catatan tersendiri.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f4-1">Buku Terpisah</span>
+          <span class="tag" data-id="f4-2">IDR</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">🗓️</div>
+        <h3 data-id="f5t">Rencana Belanja</h3>
+        <p data-id="f5d">Buat rencana belanja atau anggaran dengan daftar item beserta nama, kuantitas, dan harga. Centang item yang sudah dibeli. Konversi rencana menjadi catatan nyata.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f5-1">Daftar Item</span>
+          <span class="tag" data-id="f5-2">Ceklist</span>
+          <span class="tag" data-id="f5-3">6 Warna Tema</span>
+          <span class="tag" data-id="f5-4">Konversi ke Catatan</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">📊</div>
+        <h3 data-id="f6t">Laporan Kustom (Dashboard)</h3>
+        <p data-id="f6d">Buat kartu laporan dengan ekspresi formula sendiri: sum, avg, count, min, max. Filter per kategori, tipe, rentang tanggal. Lihat daftar catatan yang berkontribusi pada nilai laporan.</p>
+        <div class="tag-row">
+          <span class="tag">SUM / AVG / COUNT</span>
+          <span class="tag">MIN / MAX</span>
+          <span class="tag" data-id="f6-1">Filter Dinamis</span>
+          <span class="tag" data-id="f6-2">Detail Catatan</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">⚖️</div>
+        <h3 data-id="f7t">Bandingkan Harga</h3>
+        <p data-id="f7d">Bandingkan produk dengan satuan berbeda (kg, gram, liter, ml, pcs). Normalisasi harga per satuan otomatis. Dukung diskon persen, diskon flat, tiered discount, dan promo BOGO.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f7-1">Per Satuan</span>
+          <span class="tag" data-id="f7-2">Diskon %</span>
+          <span class="tag" data-id="f7-3">Diskon Flat</span>
+          <span class="tag">BOGO</span>
+          <span class="tag" data-id="f7-4">Tiered</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">⌨️</div>
+        <h3 data-id="f8t">Singkatan Teks</h3>
+        <p data-id="f8d">Daftarkan singkatan untuk nama-nama yang sering dipakai. Ketik singkat, otomatis muncul sebagai saran saat menambah catatan.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f8-1">Autocomplete</span>
+          <span class="tag" data-id="f8-2">Saran Prioritas</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">📤</div>
+        <h3 data-id="f9t">Ekspor &amp; Impor Data</h3>
+        <p data-id="f9d">Ekspor semua data sebagai cadangan JSON lengkap atau ekspor catatan sebagai CSV dengan filter tanggal, kategori, dan nominal. Impor kembali kapan saja.</p>
+        <div class="tag-row">
+          <span class="tag">JSON Backup</span>
+          <span class="tag">CSV Export</span>
+          <span class="tag">CSV Import</span>
+          <span class="tag" data-id="f9-1">Filter Ekspor</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">🔐</div>
+        <h3 data-id="f10t">Verifikasi Integritas Cadangan</h3>
+        <p data-id="f10d">Setiap cadangan menghasilkan kode verifikasi 12 karakter (dari SHA-256). Penerima bisa mencocokkan kode ini untuk memastikan file tidak dimodifikasi saat transit.</p>
+        <div class="tag-row">
+          <span class="tag">SHA-256</span>
+          <span class="tag" data-id="f10-1">Kode 12 Karakter</span>
+          <span class="tag" data-id="f10-2">Anti Tamper</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">📷</div>
+        <h3 data-id="f11t">Berbagi via QR Code</h3>
+        <p data-id="f11d">Bagikan rencana atau laporan ke perangkat lain menggunakan QR code. Tidak butuh internet — transfer data antar perangkat secara langsung.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f11-1">Tanpa Internet</span>
+          <span class="tag" data-id="f11-2">Antar Perangkat</span>
+          <span class="tag" data-id="f11-3">Rencana &amp; Laporan</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">📋</div>
+        <h3 data-id="f12t">Log Aktivitas</h3>
+        <p data-id="f12d">Setiap tindakan (tambah, edit, hapus, impor, ekspor) dicatat secara otomatis dengan timestamp. Audit trail lengkap untuk semua perubahan data.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f12-1">Audit Trail</span>
+          <span class="tag" data-id="f12-2">Timestamp</span>
+          <span class="tag" data-id="f12-3">Riwayat Lengkap</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">🔥</div>
+        <h3 data-id="f13t">Streak &amp; Motivasi</h3>
+        <p data-id="f13d">Sistem streak harian untuk memotivasi pencatatan konsisten. Tampilkan streak saat ini, streak terpanjang, dan kutipan motivasi finansial setiap hari.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f13-1">Streak Harian</span>
+          <span class="tag" data-id="f13-2">XP System</span>
+          <span class="tag" data-id="f13-3">Kutipan Motivasi</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">🌙</div>
+        <h3 data-id="f14t">Tema Gelap &amp; Terang</h3>
+        <p data-id="f14d">Pilih tema sesuai preferensi. Desain minimalis bergaya Precision Monochrome — terinspirasi dari antarmuka perbankan modern. Font Inter untuk UI, JetBrains Mono untuk angka.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f14-1">Dark Mode</span>
+          <span class="tag" data-id="f14-2">Light Mode</span>
+          <span class="tag">Inter</span>
+          <span class="tag">JetBrains Mono</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">🗑️</div>
+        <h3 data-id="f15t">Hapus Massal</h3>
+        <p data-id="f15d">Pilih dan hapus banyak catatan sekaligus. Semua penghapusan adalah soft delete — catatan bisa dipulihkan. Hard delete permanen tersedia untuk pembersihan akhir.</p>
+        <div class="tag-row">
+          <span class="tag" data-id="f15-1">Seleksi Multi</span>
+          <span class="tag" data-id="f15-2">Soft Delete</span>
+          <span class="tag" data-id="f15-3">Bisa Dipulihkan</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="fc-icon">💾</div>
+        <h3 data-id="f16t">Database Lokal SQLite</h3>
+        <p data-id="f16d">Seluruh data tersimpan di SQLite langsung di perangkat. Tidak ada server, tidak ada cloud, tidak ada langganan. Data adalah milikmu sepenuhnya.</p>
+        <div class="tag-row">
+          <span class="tag">SQLite</span>
+          <span class="tag" data-id="f16-1">100% Offline</span>
+          <span class="tag" data-id="f16-2">Tanpa Biaya</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SPESIFIKASI TEKNIS -->
+  <section class="section" id="specs">
+    <div class="section-header">
+      <div class="section-icon">⚙️</div>
+      <h2 data-id="s-specs">Spesifikasi Teknis</h2>
+    </div>
+    <div class="spec-row">
+      <div class="spec-box"><div class="spec-label" data-id="sp1l">Platform</div><div class="spec-value">Android</div></div>
+      <div class="spec-box"><div class="spec-label" data-id="sp2l">Framework</div><div class="spec-value">React Native 0.82</div></div>
+      <div class="spec-box"><div class="spec-label" data-id="sp3l">Database</div><div class="spec-value">SQLite (lokal)</div></div>
+      <div class="spec-box"><div class="spec-label" data-id="sp4l">Runtime JS</div><div class="spec-value">Hermes Engine</div></div>
+    </div>
+    <div class="spec-row">
+      <div class="spec-box"><div class="spec-label" data-id="sp5l">Koneksi Internet</div><div class="spec-value" data-id="sp5v">Tidak diperlukan</div></div>
+      <div class="spec-box"><div class="spec-label" data-id="sp6l">Akun Pengguna</div><div class="spec-value" data-id="sp6v">Tidak diperlukan</div></div>
+      <div class="spec-box"><div class="spec-label" data-id="sp7l">Mata Uang</div><div class="spec-value">IDR (Rupiah)</div></div>
+      <div class="spec-box"><div class="spec-label" data-id="sp8l">Bahasa</div><div class="spec-value" data-id="sp8v">Indonesia</div></div>
+    </div>
+    <div class="spec-row">
+      <div class="spec-box"><div class="spec-label" data-id="sp9l">Penyimpanan Data</div><div class="spec-value" data-id="sp9v">Hanya di perangkat</div></div>
+      <div class="spec-box"><div class="spec-label" data-id="sp10l">Enkripsi</div><div class="spec-value" data-id="sp10v">Disk enkripsi Android</div></div>
+      <div class="spec-box"><div class="spec-label" data-id="sp11l">State Management</div><div class="spec-value">Zustand</div></div>
+      <div class="spec-box"><div class="spec-label" data-id="sp12l">Navigasi</div><div class="spec-value">React Navigation</div></div>
+    </div>
+  </section>
+
+  <!-- KEBIJAKAN PRIVASI -->
+  <section class="section" id="privacy">
+    <div class="section-header">
+      <div class="section-icon">🔒</div>
+      <h2 data-id="s-privacy">Kebijakan Privasi</h2>
+    </div>
+    <div class="callout-blue">
+      <strong data-id="prv-short-label">Singkatnya:</strong> <span data-id="prv-short">Musatat tidak mengumpulkan apapun. Tidak ada analitik, laporan crash, pengidentifikasi, maupun panggilan jaringan — selamanya. Semua data tersimpan di database SQLite lokal di perangkatmu.</span>
+    </div>
+    <div class="card">
+      <h3 data-id="prv-1h">Apa yang Kami Kumpulkan</h3>
+      <ul class="card-list">
+        <li data-id="prv-1a">Kami tidak mengumpulkan <strong>apapun</strong>. Tidak ada informasi pribadi, data penggunaan, pengidentifikasi perangkat, maupun data keuangan yang pernah dikirim ke mana pun.</li>
+        <li data-id="prv-1b">Semua catatan, rencana, dan laporan yang kamu buat hanya tersimpan di database SQLite lokal di perangkatmu sendiri.</li>
+        <li data-id="prv-1c">Aplikasi ini tidak membuat permintaan jaringan sama sekali. Tidak ada server backend, tidak ada sinkronisasi cloud, tidak ada database jarak jauh.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-id="prv-2h">Penggunaan Kamera</h3>
+      <ul class="card-list">
+        <li data-id="prv-2a">Kamera hanya digunakan untuk memindai kode QR Musatat untuk mengimpor catatan atau rencana secara lokal.</li>
+        <li data-id="prv-2b">Tidak ada foto yang diambil, disimpan, atau dikirimkan.</li>
+        <li data-id="prv-2c">Kamera tidak pernah diaktifkan di latar belakang.</li>
+        <li data-id="prv-2d">Akses kamera hanya diminta saat kamu membuka layar Pindai QR.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-id="prv-3h">File Cadangan &amp; Ekspor</h3>
+      <ul class="card-list">
+        <li data-id="prv-3a">Saat kamu mengekspor cadangan, file ditulis ke folder cache perangkat dan dihapus segera setelah kamu membagikan atau menutupnya.</li>
+        <li data-id="prv-3b">Developer tidak memiliki akses ke file cadangan yang kamu buat.</li>
+        <li data-id="prv-3c">File cadangan berisi seluruh catatan keuanganmu dalam teks biasa. Kamu sepenuhnya bertanggung jawab atas cara dan kepada siapa file tersebut dibagikan.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-id="prv-4h">SDK &amp; Layanan Pihak Ketiga</h3>
+      <p data-id="prv-4p">Musatat tidak menggunakan SDK analitik, periklanan, pelaporan crash, atau pelacakan pihak ketiga apapun.</p>
+      <div class="pill-row">
+        <span class="pill pill-no">✕ Google Analytics</span>
+        <span class="pill pill-no">✕ Firebase</span>
+        <span class="pill pill-no">✕ Facebook SDK</span>
+        <span class="pill pill-no">✕ Crashlytics</span>
+        <span class="pill pill-no">✕ Iklan</span>
+        <span class="pill pill-no">✕ Cloud Sync</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3 data-id="prv-5h">Privasi Anak-Anak</h3>
+      <p data-id="prv-5p">Musatat tidak mengumpulkan informasi dari siapapun, termasuk anak di bawah 13 tahun. Kebijakan zero-collection berlaku secara universal.</p>
+    </div>
+    <div class="card">
+      <h3 data-id="prv-6h">Perubahan Kebijakan</h3>
+      <p data-id="prv-6p">Jika kebijakan privasi ini berubah, versi terbaru akan diposting di halaman ini dengan tanggal berlaku yang baru.</p>
+    </div>
+  </section>
+
+  <!-- KEAMANAN DATA -->
+  <section class="section" id="data-safety">
+    <div class="section-header">
+      <div class="section-icon">🛡️</div>
+      <h2 data-id="s-datasafety">Keamanan Data</h2>
+    </div>
+    <div class="callout-blue">
+      <strong data-id="ds-short-label">Ringkasan:</strong> <span data-id="ds-short">Tidak ada data yang dikumpulkan atau dibagikan kepada developer atau pihak ketiga manapun. Semua data tetap di perangkat.</span>
+    </div>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-id="dt-col1">Kategori</th>
+              <th data-id="dt-col2">Dikumpulkan?</th>
+              <th data-id="dt-col3">Dibagikan?</th>
+              <th data-id="dt-col4">Keterangan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-id="dt-r1c1">Info keuangan</td><td class="no" data-id="no">Tidak</td><td class="no" data-id="no">Tidak</td><td data-id="dt-r1n">Hanya lokal</td></tr>
+            <tr><td data-id="dt-r2c1">Info pribadi</td><td class="no" data-id="no">Tidak</td><td class="no" data-id="no">Tidak</td><td data-id="dt-r2n">Tidak perlu akun</td></tr>
+            <tr><td data-id="dt-r3c1">ID Perangkat</td><td class="no" data-id="no">Tidak</td><td class="no" data-id="no">Tidak</td><td>—</td></tr>
+            <tr><td data-id="dt-r4c1">Data penggunaan</td><td class="no" data-id="no">Tidak</td><td class="no" data-id="no">Tidak</td><td data-id="dt-r4n">Tidak ada analitik</td></tr>
+            <tr><td data-id="dt-r5c1">Kamera / foto</td><td class="no" data-id="no">Tidak</td><td class="no" data-id="no">Tidak</td><td data-id="dt-r5n">Hanya pindai QR; tidak disimpan</td></tr>
+            <tr><td data-id="dt-r6c1">File cadangan</td><td class="na" data-id="dt-r6y">Pengguna saja</td><td class="na" data-id="dt-r6y">Pengguna saja</td><td data-id="dt-r6n">Developer tidak memiliki akses</td></tr>
+            <tr><td data-id="dt-r7c1">Log crash</td><td class="no" data-id="no">Tidak</td><td class="no" data-id="no">Tidak</td><td data-id="dt-r7n">Tidak ada SDK crash</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card">
+      <h3 data-id="ds-1h">Enkripsi Data</h3>
+      <ul class="card-list">
+        <li data-id="ds-1a">Data tersimpan dalam SQLite lokal. Enkripsi bergantung pada enkripsi disk perangkat Android (full-disk atau file-based encryption).</li>
+        <li data-id="ds-1b">Tidak ada data yang pernah dikirim melalui jaringan.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-id="ds-2h">Penghapusan Data</h3>
+      <ul class="card-list">
+        <li data-id="ds-2a">Menghapus instalasi aplikasi menghapus semua data lokal secara permanen.</li>
+        <li data-id="ds-2b">Di dalam aplikasi, kamu bisa soft-delete atau hapus massal catatan kapan saja.</li>
+        <li data-id="ds-2c">Tidak ada data di server yang perlu dihapus.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- IZIN -->
+  <section class="section" id="permissions">
+    <div class="section-header">
+      <div class="section-icon">📋</div>
+      <h2 data-id="s-izin">Izin Aplikasi</h2>
+    </div>
+    <div class="card">
+      <h3 data-id="iz-1h">KAMERA</h3>
+      <ul class="card-list">
+        <li data-id="iz-1a"><strong data-id="iz-why">Mengapa:</strong> <span data-id="iz-1a-t">Khusus untuk memindai kode QR Musatat. Transfer data antar perangkat tanpa internet.</span></li>
+        <li data-id="iz-1b"><strong data-id="iz-when">Kapan:</strong> <span data-id="iz-1b-t">Hanya saat layar Pindai QR dibuka dan izin diberikan. Tidak pernah di latar belakang.</span></li>
+        <li data-id="iz-1c"><strong data-id="iz-not">Yang TIDAK dilakukan:</strong> <span data-id="iz-1c-t">Tidak ada foto yang diambil, disimpan, atau diunggah.</span></li>
+        <li data-id="iz-1d"><strong data-id="iz-rev">Cabut izin:</strong> <span data-id="iz-1d-t">Pengaturan → Aplikasi → Musatat → Izin → Kamera.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-id="iz-2h">BACA / TULIS PENYIMPANAN (Android 9 ke bawah)</h3>
+      <ul class="card-list">
+        <li data-id="iz-2a"><strong data-id="iz-why">Mengapa:</strong> <span data-id="iz-2a-t">Diperlukan di Android lama untuk memilih dan menyimpan file cadangan.</span></li>
+        <li data-id="iz-2b"><strong>Android 10+:</strong> <span data-id="iz-2b-t">Menggunakan Storage Access Framework (scoped storage). Tidak ada izin penyimpanan luas.</span></li>
+        <li data-id="iz-2c"><strong data-id="iz-not">Yang TIDAK dilakukan:</strong> <span data-id="iz-2c-t">Tidak memindai, membaca, atau mengindeks file lain.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-id="iz-3h">Tidak Ada Izin Lain</h3>
+      <p data-id="iz-3p">Musatat tidak meminta: lokasi, mikrofon, kontak, status telepon, notifikasi, Bluetooth, Wi-Fi, NFC, atau biometrik.</p>
+      <div class="pill-row">
+        <span class="pill pill-no">✕ <span data-id="p-loc">Lokasi</span></span>
+        <span class="pill pill-no">✕ <span data-id="p-mic">Mikrofon</span></span>
+        <span class="pill pill-no">✕ <span data-id="p-con">Kontak</span></span>
+        <span class="pill pill-no">✕ <span data-id="p-phn">Telepon</span></span>
+        <span class="pill pill-no">✕ Bluetooth</span>
+        <span class="pill pill-no">✕ Internet</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KETENTUAN -->
+  <section class="section" id="terms">
+    <div class="section-header">
+      <div class="section-icon">📄</div>
+      <h2 data-id="s-terms">Ketentuan Layanan</h2>
+    </div>
+    <div class="callout">
+      <strong data-id="tos-warn">Baca dengan seksama.</strong> <span data-id="tos-warn-t">Dengan menginstal atau menggunakan Musatat, kamu menyetujui ketentuan ini. Jika tidak setuju, jangan gunakan aplikasi ini.</span>
+    </div>
+    <div class="card">
+      <h3 data-id="tos-1h">1. Tujuan Aplikasi</h3>
+      <p data-id="tos-1p">Musatat adalah alat pencatatan keuangan pribadi untuk kemudahan informasi saja. Ini <strong data-id="tos-1-not">bukan</strong> <span data-id="tos-1-desc">layanan konsultasi keuangan, perangkat lunak akuntansi, alat pajak, atau platform investasi. Tidak ada konten dalam aplikasi yang merupakan saran keuangan, hukum, pajak, atau investasi.</span></p>
+    </div>
+    <div class="card">
+      <h3 data-id="tos-2h">2. Tanpa Garansi</h3>
+      <ul class="card-list">
+        <li data-id="tos-2a">Aplikasi disediakan <strong>"SEBAGAIMANA ADANYA"</strong> tanpa garansi apapun, tersurat maupun tersirat.</li>
+        <li data-id="tos-2b">Developer tidak menjamin aplikasi bebas error, tidak terputus, atau menghasilkan hasil yang akurat.</li>
+        <li data-id="tos-2c">Perhitungan didasarkan pada data yang kamu masukkan. Developer tidak bertanggung jawab atas kesalahan dari entri data yang salah.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-id="tos-3h">3. Batasan Tanggung Jawab</h3>
+      <p data-id="tos-3intro" style="margin-bottom:10px;">Developer tidak bertanggung jawab atas:</p>
+      <ul class="card-list">
+        <li data-id="tos-3a">Kehilangan atau kerusakan data akibat kerusakan perangkat, pembaruan OS, atau penghapusan instalasi.</li>
+        <li data-id="tos-3b">Keputusan keuangan yang dibuat berdasarkan informasi di aplikasi.</li>
+        <li data-id="tos-3c">Pembagian file cadangan secara tidak sengaja maupun disengaja kepada pihak yang tidak berwenang. Setelah file meninggalkan perangkatmu, itu sepenuhnya tanggung jawabmu.</li>
+        <li data-id="tos-3d">Akses tidak sah ke perangkat atau database lokal aplikasi.</li>
+        <li data-id="tos-3e">Penyalahgunaan aplikasi atau data yang diekspor oleh siapapun.</li>
+        <li data-id="tos-3f">Kerusakan tidak langsung, insidental, atau konsekuensial apapun dari penggunaan aplikasi.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-id="tos-4h">4. Tanggung Jawab Pengguna</h3>
+      <ul class="card-list">
+        <li data-id="tos-4a">Kamu bertanggung jawab penuh atas keakuratan data yang dimasukkan.</li>
+        <li data-id="tos-4b">Kamu bertanggung jawab menjaga cadangan data secara berkala. Developer sangat menyarankan ekspor cadangan rutin.</li>
+        <li data-id="tos-4c">Kamu bertanggung jawab atas semua keputusan berdasarkan informasi di aplikasi.</li>
+        <li data-id="tos-4d">Kamu tidak boleh menggunakan aplikasi untuk tujuan ilegal.</li>
+        <li data-id="tos-4e">Kamu bertanggung jawab mengamankan perangkatmu. Siapapun dengan akses ke perangkat yang tidak terkunci dapat mengakses data aplikasi.</li>
+        <li data-id="tos-4f">Saat berbagi file cadangan, penerima memiliki akses penuh ke semua data keuangan di dalamnya. Bagikan hanya kepada orang yang kamu percaya sepenuhnya.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-id="tos-5h">5. Peringatan Cadangan Data</h3>
+      <p data-id="tos-5p">Musatat menyimpan semua data lokal. Tidak ada cadangan cloud otomatis. <strong data-id="tos-5-warn">Jika kamu menghapus instalasi, mereset perangkat, atau kehilangan perangkat tanpa mengekspor cadangan terlebih dahulu, datamu hilang secara permanen.</strong> Developer tidak dapat memulihkan data dalam keadaan apapun.</p>
+    </div>
+    <div class="card">
+      <h3 data-id="tos-6h">6. Kekayaan Intelektual</h3>
+      <p data-id="tos-6p">Aplikasi, kode sumber, desain, dan semua konten terkait adalah kekayaan intelektual developer. Kamu tidak boleh menyalin, memodifikasi, mendistribusikan, atau merekayasa balik aplikasi.</p>
+    </div>
+    <div class="card">
+      <h3 data-id="tos-7h">7. Perubahan Aplikasi atau Ketentuan</h3>
+      <p data-id="tos-7p">Developer berhak memperbarui atau menghentikan aplikasi kapan saja. Ketentuan yang diperbarui akan diposting di halaman ini. Penggunaan berlanjut berarti menerima ketentuan baru.</p>
+    </div>
+    <div class="card">
+      <h3 data-id="tos-8h">8. Hukum yang Berlaku</h3>
+      <p data-id="tos-8p">Ketentuan ini diatur oleh hukum Republik Indonesia.</p>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="section" id="contact">
+    <div class="section-header">
+      <div class="section-icon">✉️</div>
+      <h2 data-id="s-contact">Kontak</h2>
+    </div>
+    <div class="contact-card">
+      <h3 data-id="ct-title">Ada Pertanyaan atau Masalah?</h3>
+      <p data-id="ct-sub">Untuk pertanyaan privasi, laporan bug, atau dukungan umum — hubungi langsung. Waktu respons mungkin bervariasi karena ini adalah aplikasi yang dikembangkan secara mandiri.</p>
+      <a href="mailto:ahsan.sibghatullah49@gmail.com?subject=%5BMusatat%5D%5BContact%5D">ahsan.sibghatullah49@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Musatat. <span data-id="ft-rights">Hak cipta dilindungi.</span><br/>
+  <a href="#privacy" data-id="ft-prv">Kebijakan Privasi</a> · <a href="#terms" data-id="ft-tos">Ketentuan Layanan</a> · <a href="#contact" data-id="ft-ct">Kontak</a></p>
+</footer>
+
+<script>
+const translations = {
+  id: {
+    "nav-fitur":"Fitur","nav-privacy":"Privasi","nav-datasafety":"Keamanan Data","nav-izin":"Izin","nav-terms":"Ketentuan","nav-contact":"Kontak",
+    "hero-sub":"Pencatat keuangan pribadi. Sepenuhnya offline. Data kamu tidak pernah meninggalkan perangkat.",
+    "b1":"Tanpa Internet","b2":"Tanpa Akun","b3":"Zero Pengumpulan Data",
+    "effective":"Berlaku sejak: 16 Juni 2025",
+    "s-fitur":"Fitur Lengkap","s-specs":"Spesifikasi Teknis","s-privacy":"Kebijakan Privasi","s-datasafety":"Keamanan Data","s-izin":"Izin Aplikasi","s-terms":"Ketentuan Layanan","s-contact":"Kontak",
+    "f1t":"Catatan Pemasukan & Pengeluaran","f1d":"Tambah, edit, dan hapus catatan keuangan dengan judul, nominal, kuantitas, kategori, tanggal, dan catatan opsional. Dukung format mata uang IDR.","f1-1":"Pemasukan & Pengeluaran","f1-2":"Kuantitas","f1-3":"Soft Delete","f1-4":"Favorit",
+    "f2t":"Filter & Pencarian Canggih","f2d":"Filter catatan berdasarkan tipe, multi-kategori, rentang tanggal, rentang nominal, dan teks pencarian. Pagination untuk performa optimal.","f2-1":"Multi Kategori","f2-2":"Rentang Tanggal","f2-3":"Rentang Nominal","f2-4":"Full-text Search",
+    "f3t":"Manajemen Kategori","f3d":"Kategori bawaan untuk pemasukan dan pengeluaran. Tambah, edit, dan hapus kategori kustom sesuai kebutuhan.","f3-1":"Kategori Kustom","f3-2":"Pemasukan & Pengeluaran",
+    "f4t":"Multi Buku (Akun)","f4d":"Buat beberapa buku keuangan terpisah — misalnya Buku Pribadi, Buku Usaha, atau Buku Keluarga. Setiap buku memiliki catatan tersendiri.","f4-1":"Buku Terpisah","f4-2":"IDR",
+    "f5t":"Rencana Belanja","f5d":"Buat rencana belanja atau anggaran dengan daftar item beserta nama, kuantitas, dan harga. Centang item yang sudah dibeli. Konversi rencana menjadi catatan nyata.","f5-1":"Daftar Item","f5-2":"Ceklist","f5-3":"6 Warna Tema","f5-4":"Konversi ke Catatan",
+    "f6t":"Laporan Kustom (Dashboard)","f6d":"Buat kartu laporan dengan ekspresi formula sendiri: sum, avg, count, min, max. Filter per kategori, tipe, rentang tanggal.","f6-1":"Filter Dinamis","f6-2":"Detail Catatan",
+    "f7t":"Bandingkan Harga","f7d":"Bandingkan produk dengan satuan berbeda (kg, gram, liter, ml, pcs). Normalisasi harga per satuan otomatis. Dukung diskon persen, flat, tiered, dan BOGO.","f7-1":"Per Satuan","f7-2":"Diskon %","f7-3":"Diskon Flat","f7-4":"Tiered",
+    "f8t":"Singkatan Teks","f8d":"Daftarkan singkatan untuk nama-nama yang sering dipakai. Ketik singkat, otomatis muncul sebagai saran saat menambah catatan.","f8-1":"Autocomplete","f8-2":"Saran Prioritas",
+    "f9t":"Ekspor & Impor Data","f9d":"Ekspor semua data sebagai cadangan JSON atau catatan sebagai CSV dengan filter. Impor kembali kapan saja.","f9-1":"Filter Ekspor",
+    "f10t":"Verifikasi Integritas Cadangan","f10d":"Setiap cadangan menghasilkan kode verifikasi 12 karakter dari SHA-256. Penerima bisa mencocokkan kode untuk memastikan file tidak dimodifikasi.","f10-1":"Kode 12 Karakter","f10-2":"Anti Tamper",
+    "f11t":"Berbagi via QR Code","f11d":"Bagikan rencana atau laporan ke perangkat lain menggunakan QR code. Tidak butuh internet — transfer langsung antar perangkat.","f11-1":"Tanpa Internet","f11-2":"Antar Perangkat","f11-3":"Rencana & Laporan",
+    "f12t":"Log Aktivitas","f12d":"Setiap tindakan dicatat otomatis dengan timestamp. Audit trail lengkap untuk semua perubahan data.","f12-1":"Audit Trail","f12-2":"Timestamp","f12-3":"Riwayat Lengkap",
+    "f13t":"Streak & Motivasi","f13d":"Sistem streak harian untuk memotivasi pencatatan konsisten. Tampilkan streak saat ini, terpanjang, dan kutipan motivasi finansial.","f13-1":"Streak Harian","f13-2":"XP System","f13-3":"Kutipan Motivasi",
+    "f14t":"Tema Gelap & Terang","f14d":"Pilih tema sesuai preferensi. Desain minimalis bergaya Precision Monochrome.","f14-1":"Dark Mode","f14-2":"Light Mode",
+    "f15t":"Hapus Massal","f15d":"Pilih dan hapus banyak catatan sekaligus. Soft delete bisa dipulihkan.","f15-1":"Seleksi Multi","f15-2":"Soft Delete","f15-3":"Bisa Dipulihkan",
+    "f16t":"Database Lokal SQLite","f16d":"Seluruh data tersimpan di SQLite di perangkat. Tidak ada server, tidak ada cloud.","f16-1":"100% Offline","f16-2":"Tanpa Biaya",
+    "sp1l":"Platform","sp2l":"Framework","sp3l":"Database","sp4l":"Runtime JS","sp5l":"Koneksi Internet","sp5v":"Tidak diperlukan","sp6l":"Akun Pengguna","sp6v":"Tidak diperlukan","sp7l":"Mata Uang","sp8l":"Bahasa","sp8v":"Indonesia","sp9l":"Penyimpanan Data","sp9v":"Hanya di perangkat","sp10l":"Enkripsi","sp10v":"Disk enkripsi Android","sp11l":"State Management","sp12l":"Navigasi",
+    "prv-short-label":"Singkatnya:","prv-short":"Musatat tidak mengumpulkan apapun. Tidak ada analitik, laporan crash, pengidentifikasi, maupun panggilan jaringan — selamanya.",
+    "prv-1h":"Apa yang Kami Kumpulkan","prv-1a":"Kami tidak mengumpulkan apapun. Tidak ada informasi pribadi, data penggunaan, pengidentifikasi perangkat, maupun data keuangan yang pernah dikirim ke mana pun.","prv-1b":"Semua catatan, rencana, dan laporan hanya tersimpan di SQLite lokal.","prv-1c":"Tidak ada permintaan jaringan. Tidak ada server backend.",
+    "prv-2h":"Penggunaan Kamera","prv-2a":"Kamera hanya untuk memindai kode QR Musatat.","prv-2b":"Tidak ada foto yang diambil, disimpan, atau dikirimkan.","prv-2c":"Kamera tidak pernah aktif di latar belakang.","prv-2d":"Akses kamera hanya diminta saat layar Pindai QR dibuka.",
+    "prv-3h":"File Cadangan & Ekspor","prv-3a":"File cadangan ditulis ke cache perangkat dan dihapus segera setelah dibagikan.","prv-3b":"Developer tidak memiliki akses ke file cadangan.","prv-3c":"File cadangan berisi data keuangan teks biasa. Kamu sepenuhnya bertanggung jawab.",
+    "prv-4h":"SDK & Pihak Ketiga","prv-4p":"Musatat tidak menggunakan SDK analitik, periklanan, pelaporan crash, atau pelacakan apapun.",
+    "prv-5h":"Privasi Anak-Anak","prv-5p":"Musatat tidak mengumpulkan informasi dari siapapun, termasuk anak di bawah 13 tahun.",
+    "prv-6h":"Perubahan Kebijakan","prv-6p":"Jika kebijakan berubah, versi terbaru akan diposting di halaman ini.",
+    "ds-short-label":"Ringkasan:","ds-short":"Tidak ada data yang dikumpulkan atau dibagikan. Semua data tetap di perangkat.",
+    "dt-col1":"Kategori","dt-col2":"Dikumpulkan?","dt-col3":"Dibagikan?","dt-col4":"Keterangan",
+    "dt-r1c1":"Info keuangan","no":"Tidak","dt-r1n":"Hanya lokal","dt-r2c1":"Info pribadi","dt-r2n":"Tidak perlu akun","dt-r3c1":"ID Perangkat","dt-r4c1":"Data penggunaan","dt-r4n":"Tidak ada analitik","dt-r5c1":"Kamera / foto","dt-r5n":"Hanya pindai QR; tidak disimpan","dt-r6c1":"File cadangan","dt-r6y":"Pengguna saja","dt-r6n":"Developer tidak memiliki akses","dt-r7c1":"Log crash","dt-r7n":"Tidak ada SDK crash",
+    "ds-1h":"Enkripsi Data","ds-1a":"Data tersimpan di SQLite lokal. Enkripsi bergantung pada disk perangkat.","ds-1b":"Tidak ada data yang pernah dikirim melalui jaringan.",
+    "ds-2h":"Penghapusan Data","ds-2a":"Menghapus instalasi menghapus semua data lokal secara permanen.","ds-2b":"Soft-delete atau hapus massal tersedia di dalam aplikasi.","ds-2c":"Tidak ada data di server.",
+    "iz-1h":"KAMERA","iz-why":"Mengapa:","iz-when":"Kapan:","iz-not":"Yang TIDAK dilakukan:","iz-rev":"Cabut izin:","iz-1a-t":"Khusus untuk memindai kode QR Musatat.","iz-1b-t":"Hanya saat layar Pindai QR dibuka.","iz-1c-t":"Tidak ada foto yang diambil, disimpan, atau diunggah.","iz-1d-t":"Pengaturan → Aplikasi → Musatat → Izin → Kamera.",
+    "iz-2h":"BACA / TULIS PENYIMPANAN (Android 9 ke bawah)","iz-2a-t":"Diperlukan di Android lama untuk memilih dan menyimpan file cadangan.","iz-2b-t":"Android 10+ menggunakan scoped storage.","iz-2c-t":"Tidak memindai, membaca, atau mengindeks file lain.",
+    "iz-3h":"Tidak Ada Izin Lain","iz-3p":"Musatat tidak meminta: lokasi, mikrofon, kontak, status telepon, notifikasi, Bluetooth, Wi-Fi, NFC, atau biometrik.",
+    "p-loc":"Lokasi","p-mic":"Mikrofon","p-con":"Kontak","p-phn":"Telepon",
+    "tos-warn":"Baca dengan seksama.","tos-warn-t":"Dengan menginstal atau menggunakan Musatat, kamu menyetujui ketentuan ini.",
+    "tos-1h":"1. Tujuan Aplikasi","tos-1-not":"bukan","tos-1p":"Musatat adalah alat pencatatan keuangan pribadi untuk kemudahan informasi saja. Ini","tos-1-desc":"layanan konsultasi keuangan, akuntansi, pajak, atau investasi.",
+    "tos-2h":"2. Tanpa Garansi","tos-2a":"Aplikasi disediakan "SEBAGAIMANA ADANYA" tanpa garansi apapun.","tos-2b":"Developer tidak menjamin aplikasi bebas error atau menghasilkan hasil akurat.","tos-2c":"Perhitungan berdasarkan data yang kamu masukkan.",
+    "tos-3h":"3. Batasan Tanggung Jawab","tos-3intro":"Developer tidak bertanggung jawab atas:","tos-3a":"Kehilangan data akibat kerusakan perangkat, pembaruan OS, atau penghapusan instalasi.","tos-3b":"Keputusan keuangan berdasarkan informasi di aplikasi.","tos-3c":"Pembagian file cadangan kepada pihak tidak berwenang — sepenuhnya tanggung jawabmu.","tos-3d":"Akses tidak sah ke perangkat atau database lokal.","tos-3e":"Penyalahgunaan aplikasi atau data yang diekspor.","tos-3f":"Kerusakan tidak langsung atau konsekuensial dari penggunaan aplikasi.",
+    "tos-4h":"4. Tanggung Jawab Pengguna","tos-4a":"Kamu bertanggung jawab atas keakuratan data yang dimasukkan.","tos-4b":"Kamu bertanggung jawab menjaga cadangan data secara berkala.","tos-4c":"Kamu bertanggung jawab atas semua keputusan berdasarkan informasi di aplikasi.","tos-4d":"Kamu tidak boleh menggunakan aplikasi untuk tujuan ilegal.","tos-4e":"Kamu bertanggung jawab mengamankan perangkatmu.","tos-4f":"Saat berbagi cadangan, penerima memiliki akses penuh. Bagikan hanya kepada orang yang kamu percaya.",
+    "tos-5h":"5. Peringatan Cadangan Data","tos-5p":"Musatat menyimpan semua data lokal. Tidak ada cadangan cloud.","tos-5-warn":"Jika kamu menghapus instalasi atau kehilangan perangkat tanpa cadangan, datamu hilang permanen.",
+    "tos-6h":"6. Kekayaan Intelektual","tos-6p":"Aplikasi dan semua konten adalah kekayaan intelektual developer. Dilarang menyalin atau merekayasa balik.",
+    "tos-7h":"7. Perubahan Ketentuan","tos-7p":"Developer berhak memperbarui kapan saja. Penggunaan berlanjut berarti menerima ketentuan baru.",
+    "tos-8h":"8. Hukum yang Berlaku","tos-8p":"Ketentuan ini diatur oleh hukum Republik Indonesia.",
+    "ct-title":"Ada Pertanyaan atau Masalah?","ct-sub":"Untuk pertanyaan privasi, laporan bug, atau dukungan umum — hubungi langsung.",
+    "ft-rights":"Hak cipta dilindungi.","ft-prv":"Kebijakan Privasi","ft-tos":"Ketentuan Layanan","ft-ct":"Kontak"
+  },
+  en: {
+    "nav-fitur":"Features","nav-privacy":"Privacy","nav-datasafety":"Data Safety","nav-izin":"Permissions","nav-terms":"Terms","nav-contact":"Contact",
+    "hero-sub":"Personal finance tracker. Fully offline. Your data never leaves your device.",
+    "b1":"No Internet","b2":"No Account","b3":"Zero Data Collection",
+    "effective":"Effective: June 16, 2025",
+    "s-fitur":"Full Features","s-specs":"Technical Specs","s-privacy":"Privacy Policy","s-datasafety":"Data Safety","s-izin":"App Permissions","s-terms":"Terms of Service","s-contact":"Contact",
+    "f1t":"Income & Expense Records","f1d":"Add, edit, and delete financial records with title, amount, quantity, category, date, and optional note. IDR currency format supported.","f1-1":"Income & Expense","f1-2":"Quantity","f1-3":"Soft Delete","f1-4":"Favorites",
+    "f2t":"Advanced Filter & Search","f2d":"Filter records by type, multi-category, date range, amount range, and text search. Pagination for optimal performance.","f2-1":"Multi Category","f2-2":"Date Range","f2-3":"Amount Range","f2-4":"Full-text Search",
+    "f3t":"Category Management","f3d":"Built-in categories for income and expense. Add, edit, and delete custom categories as needed.","f3-1":"Custom Categories","f3-2":"Income & Expense",
+    "f4t":"Multi Books (Accounts)","f4d":"Create multiple separate financial books — e.g. Personal, Business, or Family. Each book has its own records.","f4-1":"Separate Books","f4-2":"IDR",
+    "f5t":"Shopping Plans","f5d":"Create shopping or budget plans with a list of items including name, quantity, and price. Check off purchased items. Convert plans into actual records.","f5-1":"Item List","f5-2":"Checklist","f5-3":"6 Color Themes","f5-4":"Convert to Records",
+    "f6t":"Custom Reports (Dashboard)","f6d":"Create report cards with your own formula expressions: sum, avg, count, min, max. Filter by category, type, date range.","f6-1":"Dynamic Filters","f6-2":"Record Detail",
+    "f7t":"Price Comparison","f7d":"Compare products with different units (kg, gram, liter, ml, pcs). Auto-normalize price per unit. Supports % discount, flat discount, tiered discount, and BOGO.","f7-1":"Per Unit","f7-2":"% Discount","f7-3":"Flat Discount","f7-4":"Tiered",
+    "f8t":"Text Abbreviations","f8d":"Register shortcuts for frequently used names. Type short, automatically appears as a suggestion when adding records.","f8-1":"Autocomplete","f8-2":"Priority Suggestions",
+    "f9t":"Export & Import Data","f9d":"Export all data as a full JSON backup or records as CSV with filters. Import back anytime.","f9-1":"Export Filters",
+    "f10t":"Backup Integrity Verification","f10d":"Each backup generates a 12-character verification code (SHA-256). Recipients can match the code to ensure the file was not modified.","f10-1":"12-char Code","f10-2":"Anti Tamper",
+    "f11t":"Share via QR Code","f11d":"Share plans or reports to another device using QR code. No internet needed — direct device-to-device transfer.","f11-1":"No Internet","f11-2":"Device to Device","f11-3":"Plans & Reports",
+    "f12t":"Activity Log","f12d":"Every action is automatically logged with timestamp. Complete audit trail for all data changes.","f12-1":"Audit Trail","f12-2":"Timestamp","f12-3":"Full History",
+    "f13t":"Streak & Motivation","f13d":"Daily streak system to motivate consistent recording. Shows current streak, longest streak, and a financial motivational quote.","f13-1":"Daily Streak","f13-2":"XP System","f13-3":"Motivational Quotes",
+    "f14t":"Dark & Light Theme","f14d":"Choose your preferred theme. Minimalist Precision Monochrome design inspired by modern banking interfaces.","f14-1":"Dark Mode","f14-2":"Light Mode",
+    "f15t":"Bulk Delete","f15d":"Select and delete multiple records at once. Soft delete is recoverable. Permanent hard delete also available.","f15-1":"Multi Select","f15-2":"Soft Delete","f15-3":"Recoverable",
+    "f16t":"Local SQLite Database","f16d":"All data stored in SQLite directly on the device. No server, no cloud, no subscription.","f16-1":"100% Offline","f16-2":"Free",
+    "sp1l":"Platform","sp2l":"Framework","sp3l":"Database","sp4l":"JS Runtime","sp5l":"Internet","sp5v":"Not required","sp6l":"Account","sp6v":"Not required","sp7l":"Currency","sp8l":"Language","sp8v":"Indonesian","sp9l":"Data Storage","sp9v":"Device only","sp10l":"Encryption","sp10v":"Android disk encryption","sp11l":"State Management","sp12l":"Navigation",
+    "prv-short-label":"In short:","prv-short":"Musatat collects absolutely nothing. No analytics, crash reports, identifiers, or network calls — ever.",
+    "prv-1h":"What We Collect","prv-1a":"We collect nothing. No personal info, usage data, device identifiers, or financial data is ever sent anywhere.","prv-1b":"All records, plans, and reports are stored only in local SQLite on your device.","prv-1c":"The app makes zero network requests. No backend server, no cloud sync.",
+    "prv-2h":"Camera Usage","prv-2a":"Camera is used exclusively to scan Musatat QR codes.","prv-2b":"No photos are taken, stored, or transmitted.","prv-2c":"Camera is never activated in the background.","prv-2d":"Camera access is only requested when you open the QR Scan screen.",
+    "prv-3h":"Backup & Export Files","prv-3a":"Backup files are written to device cache and deleted immediately after sharing.","prv-3b":"The developer has no access to any backup file you create.","prv-3c":"Backup files contain your financial data in plain text. You are solely responsible.",
+    "prv-4h":"Third-Party SDKs","prv-4p":"Musatat does not use any analytics, advertising, crash reporting, or tracking SDKs.",
+    "prv-5h":"Children's Privacy","prv-5p":"Musatat does not collect information from anyone, including children under 13.",
+    "prv-6h":"Policy Changes","prv-6p":"If this policy changes, the updated version will be posted on this page.",
+    "ds-short-label":"Summary:","ds-short":"No data is collected or shared with the developer or any third party. All data stays on device.",
+    "dt-col1":"Category","dt-col2":"Collected?","dt-col3":"Shared?","dt-col4":"Notes",
+    "dt-r1c1":"Financial info","no":"No","dt-r1n":"Local only","dt-r2c1":"Personal info","dt-r2n":"No account needed","dt-r3c1":"Device IDs","dt-r4c1":"Usage data","dt-r4n":"No analytics","dt-r5c1":"Camera / photos","dt-r5n":"QR scan only; nothing stored","dt-r6c1":"Backup files","dt-r6y":"User only","dt-r6n":"Developer has no access","dt-r7c1":"Crash logs","dt-r7n":"No crash SDK",
+    "ds-1h":"Data Encryption","ds-1a":"Data stored in local SQLite. Encryption depends on Android device disk encryption.","ds-1b":"No data is ever transmitted over any network.",
+    "ds-2h":"Data Deletion","ds-2a":"Uninstalling the app permanently deletes all local data.","ds-2b":"Soft-delete or bulk delete available inside the app.","ds-2c":"No server data to delete.",
+    "iz-1h":"CAMERA","iz-why":"Why:","iz-when":"When:","iz-not":"What is NOT done:","iz-rev":"Revoke:","iz-1a-t":"Used exclusively to scan Musatat QR codes.","iz-1b-t":"Only when the QR Scan screen is opened and permission is granted.","iz-1c-t":"No photos are captured, saved, or uploaded.","iz-1d-t":"Settings → Apps → Musatat → Permissions → Camera.",
+    "iz-2h":"READ / WRITE STORAGE (Android 9 and below)","iz-2a-t":"Required on older Android to pick and save backup files.","iz-2b-t":"Android 10+ uses Storage Access Framework (scoped storage).","iz-2c-t":"The app never scans, reads, or indexes other files.",
+    "iz-3h":"No Other Permissions","iz-3p":"Musatat does not request: location, microphone, contacts, phone state, notifications, Bluetooth, Wi-Fi, NFC, or biometrics.",
+    "p-loc":"Location","p-mic":"Microphone","p-con":"Contacts","p-phn":"Phone",
+    "tos-warn":"Read carefully.","tos-warn-t":"By installing or using Musatat, you agree to these terms.",
+    "tos-1h":"1. App Purpose","tos-1-not":"not","tos-1p":"Musatat is a personal financial record-keeping tool for informational convenience only. It is","tos-1-desc":"a financial advisory, accounting, tax, or investment platform.",
+    "tos-2h":"2. No Warranty","tos-2a":"The app is provided "AS IS" without warranties of any kind.","tos-2b":"The developer does not warrant the app will be error-free or produce accurate results.","tos-2c":"Calculations are based solely on data you enter.",
+    "tos-3h":"3. Limitation of Liability","tos-3intro":"The developer shall not be liable for:","tos-3a":"Loss or corruption of data due to device failure, OS update, or uninstall.","tos-3b":"Financial decisions made based on information displayed in the app.","tos-3c":"Accidental or intentional sharing of backup files with unauthorized parties — your responsibility once the file leaves your device.","tos-3d":"Unauthorized access to your device or the app's local database.","tos-3e":"Misuse of the app or exported data by you or any other person.","tos-3f":"Any indirect, incidental, or consequential damages from use of the app.",
+    "tos-4h":"4. User Responsibilities","tos-4a":"You are responsible for the accuracy of data you enter.","tos-4b":"You are responsible for maintaining regular backups.","tos-4c":"You are responsible for all decisions based on information in the app.","tos-4d":"You must not use the app for any illegal purpose.","tos-4e":"You are responsible for securing your device.","tos-4f":"When sharing a backup, the recipient has full access to all financial data. Share only with people you fully trust.",
+    "tos-5h":"5. Data Backup Warning","tos-5p":"Musatat stores all data locally. There is no automatic cloud backup.","tos-5-warn":"If you uninstall the app or lose your device without exporting a backup, your data is permanently lost.",
+    "tos-6h":"6. Intellectual Property","tos-6p":"The app and all associated content are the intellectual property of the developer.",
+    "tos-7h":"7. Changes to App or Terms","tos-7p":"The developer reserves the right to update or discontinue the app at any time. Continued use constitutes acceptance of new terms.",
+    "tos-8h":"8. Governing Law","tos-8p":"These terms are governed by the laws of the Republic of Indonesia.",
+    "ct-title":"Questions or Concerns?","ct-sub":"For privacy inquiries, bug reports, or general support — reach out directly.",
+    "ft-rights":"All rights reserved.","ft-prv":"Privacy Policy","ft-tos":"Terms of Service","ft-ct":"Contact"
+  }
+};
+
+let currentLang = "id";
+
+function setLang(lang) {
+  currentLang = lang;
+  document.querySelectorAll(".lang-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.textContent.toLowerCase() === lang);
+  });
+  const t = translations[lang];
+  document.querySelectorAll("[data-id]").forEach(el => {
+    const key = el.getAttribute("data-id");
+    if (t[key] !== undefined) el.textContent = t[key];
+  });
+  document.documentElement.lang = lang;
+}
+</script>
+</body>
+</html>
